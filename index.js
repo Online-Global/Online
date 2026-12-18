@@ -1,10 +1,10 @@
 // EDIT YOUR DETAILS HERE
 const SITE = {
   company: "HARVEX ENTERPRISES",
-  secretary: "ANNA CLOEE",
-  phone: "+254787330950",     // number for the Call button
-  whatsapp: "254787330950",   // no + and no spaces
-  email: "khushman2004singh@gmail.com",
+  secretary: "SHARON SAKWA",
+  phone: "+17822039154",     // number for the Call button
+  whatsapp: "17822039154",   // no + and no spaces
+  email: "harvexenterprise@gmail.com",
   waitSeconds: 300            // 300 = 5 minutes
 };
 
